@@ -5,7 +5,7 @@
     },
     "github.copilot.chat.commitMessageGeneration.instructions": [
         {
-            "text": "Usa formato conventional commits. Genera el mensaje de commit siguiendo estrictamente la especificación de Conventional Commits: <tipo> [ámbito opcional]: <emoji> <descripción en español>. Usa únicamente los tipos: feat, fix, docs, style, refactor, perf, test, build, ci, chore. Escribe la descripción en modo imperativo, en minúsculas y sin punto final. Ademas usa emojis para representar el tipo de commit. Por ejemplo: feat: add new feature 🚀"
+            "text": "Usa formato conventional commits. Genera el mensaje de commit siguiendo estrictamente la especificación de Conventional Commits: <tipo> [ámbito opcional]: <emoji> <descripción en español>. Usa únicamente los tipos: feat, fix, docs, style, refactor, perf, test, build, ci, chore. Escribe la descripción en modo imperativo, en minúsculas y sin punto final. Ademas usa emojis para representar el tipo de commit. Por ejemplo: feat(products): 🚀 añadir nueva funcionalidad de productos"
         }
     ]
 }
